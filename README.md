@@ -146,5 +146,3 @@ if "unique" in query:
 MIT — use it, fork it, build on it.
 
 ---
-
-Built by Kreeshal — https://github.com/kreeshal17
