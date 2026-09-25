@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# virtual environments
+venv/
+.env/
+.env
+.env.*
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# pipenv
+Pipfile.lock
+
+# python bytecode
+*.pyc
+
+# local files
+*.local
+
+# environment variables
+.env
+
+# streamlit cache
+.streamlit/
+
+# datasets
+*.csv
+*.parquet
