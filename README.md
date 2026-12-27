@@ -1,5 +1,6 @@
 # AskMyData
 
+**Live Streamlit app:** https://csv-analyzer-app-ujjwol719.streamlit.app/
 
 
 > Upload your data. Find what's wrong. Understand why.
@@ -256,4 +257,3 @@ AskMyData is currently being developed and is not yet deployed publicly.
 ## Streamlit app
 
 Run `streamlit run app.py`.
-**Live demo:** [AskMyData on Streamlit](https://csv-analyzer-app-ujjwol719.streamlit.app/)
