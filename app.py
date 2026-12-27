@@ -36,7 +36,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 # =============================================================================
 
 # Override without editing code by setting GEMINI_MODEL in secrets or the environment.
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-flash-latest"
 
 MISSING, DUPLICATE, ANOMALY, INVALID = (
     "MISSING_VALUE", "DUPLICATE", "ANOMALY", "INVALID_FORMAT",
