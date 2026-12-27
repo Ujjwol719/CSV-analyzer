@@ -1,5 +1,7 @@
 # AskMyData
 
+
+
 > Upload your data. Find what's wrong. Understand why.
 
 AskMyData is an AI-powered data quality platform that helps users analyze datasets, detect data quality issues, and understand their root causes.
@@ -254,3 +256,4 @@ AskMyData is currently being developed and is not yet deployed publicly.
 ## Streamlit app
 
 Run `streamlit run app.py`.
+**Live demo:** [AskMyData on Streamlit](https://csv-analyzer-app-ujjwol719.streamlit.app/)
