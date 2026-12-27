@@ -1,0 +1,17 @@
+name: Revert 31d56f8
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  revert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Revert commit
+        run: |
+          git config user.name "Ujjwol719"
+          git config user.email "Ujjwol719@users.noreply.github.com"
+          git revert --no-edit 31d56f8
+          git push origin HEAD:main
