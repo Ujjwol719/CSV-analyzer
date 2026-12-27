@@ -2,7 +2,8 @@
 
 **Live Streamlit app:** https://csv-analyzer-app-ujjwol719.streamlit.app/
 
-
+![AskMyData demo](assets/askmydata-demo.gif)
+ 
 > Upload your data. Find what's wrong. Understand why.
 
 AskMyData is an AI-powered data quality platform that helps users analyze datasets, detect data quality issues, and understand their root causes.
