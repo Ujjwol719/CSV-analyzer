@@ -1,3 +1,27 @@
-.streamlit/secrets.toml
-__pycache__/
 .venv/
+__pycache__/
+*.py[cod]
+
+db.sqlite3
+*.sqlite3
+
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+media/
+staticfiles/
+
+.vscode/
+.idea/
+
+.DS_Store
+.env
+backend/datasets/*.csv
+
+# AWS EC2 SSH key pairs - never commit these
+*.pem
+
+# Personal interview-prep notes, not project documentation
+interview.md
